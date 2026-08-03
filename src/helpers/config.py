@@ -10,5 +10,6 @@ class settings(BaseSettings):
         env_file =".env"
 
 
-def get_settings
+def get_settings():
+    return settings()
 
